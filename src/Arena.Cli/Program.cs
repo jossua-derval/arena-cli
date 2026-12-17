@@ -1,1 +1,2 @@
-﻿Console.WriteLine("Hello, World!");
+﻿using Arena.Core;
+Console.WriteLine("");
